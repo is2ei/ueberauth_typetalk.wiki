@@ -8,3 +8,4 @@
 | [ueberauth_slack](https://hex.pm/packages/ueberauth_slack) | [eberauth/ueberauth_slack](https://github.com/ueberauth/ueberauth_slack) |
 
 - [How to create and publish Hex.pm package (Elixir)](https://medium.com/kkempin/how-to-create-and-publish-hex-pm-package-elixir-90cb33e2592d)
+- [How to build Elixir packages and Publish to Hex.pm ?](https://medium.com/blackode/how-to-write-elixir-packages-and-publish-to-hex-pm-8723038ebe76)
