@@ -3,6 +3,7 @@
 |-----|------------|-----------|
 | [ueberauth](https://hex.pm/packages/ueberauth) | [ueberauth/ueberauth](https://github.com/ueberauth/ueberauth) | YES |
 | | [ueberauth/ueberauth_example](https://github.com/ueberauth/ueberauth_example) |
+| [ueberauth_flickr](https://hex.pm/packages/ueberauth_flickr) | [christopheradams/ueberauth_flickr](https://github.com/christopheradams/ueberauth_flickr) | YES |
 | [ueberauth_google](https://hex.pm/packages/ueberauth_google) | [ueberauth/ueberauth_google](https://github.com/ueberauth/ueberauth_google) | NO |
 | [ueberauth_github](https://hex.pm/packages/ueberauth_github) | [ueberauth/ueberauth_github](https://github.com/ueberauth/ueberauth_github) | NO |
 | [ueberauth_gitlab](https://hex.pm/packages/ueberauth_gitlab) | [mtchavez/ueberauth_gitlab](https://github.com/mtchavez/ueberauth_gitlab) | YES |
