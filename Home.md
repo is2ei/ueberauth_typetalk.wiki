@@ -9,6 +9,7 @@
 | [ueberauth_gitlab](https://hex.pm/packages/ueberauth_gitlab) | [mtchavez/ueberauth_gitlab](https://github.com/mtchavez/ueberauth_gitlab) | YES |
 | [ueberauth_weibo](https://hex.pm/packages/ueberauth_weibo) | [he9qi/ueberauth_weibo](https://github.com/he9qi/ueberauth_weibo) | YES |
 | [ueberauth_vk](https://hex.pm/packages/ueberauth_vk) | [sobolevn/ueberauth_vk](https://github.com/sobolevn/ueberauth_vk) | YES |
+| [ueberauth_steam](https://hex.pm/packages/ueberauth_steam) | [shinyscorpion/ueberauth_steam](https://github.com/shinyscorpion/ueberauth_steam) | YES |
 
 - [How to create and publish Hex.pm package (Elixir)](https://medium.com/kkempin/how-to-create-and-publish-hex-pm-package-elixir-90cb33e2592d)
 - [How to build Elixir packages and Publish to Hex.pm ?](https://medium.com/blackode/how-to-write-elixir-packages-and-publish-to-hex-pm-8723038ebe76)
