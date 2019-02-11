@@ -5,9 +5,9 @@
 | | [ueberauth/ueberauth_example](https://github.com/ueberauth/ueberauth_example) |
 | [ueberauth_google](https://hex.pm/packages/ueberauth_google) | [ueberauth/ueberauth_google](https://github.com/ueberauth/ueberauth_google) | NO |
 | [ueberauth_github](https://hex.pm/packages/ueberauth_github) | [ueberauth/ueberauth_github](https://github.com/ueberauth/ueberauth_github) | NO |
+| [ueberauth_gitlab](https://hex.pm/packages/ueberauth_gitlab) | [mtchavez/ueberauth_gitlab](https://github.com/mtchavez/ueberauth_gitlab) | YES |
 | [ueberauth_slack](https://hex.pm/packages/ueberauth_slack) | [eberauth/ueberauth_slack](https://github.com/ueberauth/ueberauth_slack) | NO |
 | [ueberauth_steam](https://hex.pm/packages/ueberauth_steam) | [shinyscorpion/ueberauth_steam](https://github.com/shinyscorpion/ueberauth_steam) | YES |
-| [ueberauth_gitlab](https://hex.pm/packages/ueberauth_gitlab) | [mtchavez/ueberauth_gitlab](https://github.com/mtchavez/ueberauth_gitlab) | YES |
 | [ueberauth_weibo](https://hex.pm/packages/ueberauth_weibo) | [he9qi/ueberauth_weibo](https://github.com/he9qi/ueberauth_weibo) | YES |
 | [ueberauth_vk](https://hex.pm/packages/ueberauth_vk) | [sobolevn/ueberauth_vk](https://github.com/sobolevn/ueberauth_vk) | YES |
 
