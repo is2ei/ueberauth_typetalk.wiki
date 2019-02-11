@@ -6,6 +6,7 @@
 | [ueberauth_google](https://hex.pm/packages/ueberauth_google) | [ueberauth/ueberauth_google](https://github.com/ueberauth/ueberauth_google) | NO |
 | [ueberauth_github](https://hex.pm/packages/ueberauth_github) | [ueberauth/ueberauth_github](https://github.com/ueberauth/ueberauth_github) | NO |
 | [ueberauth_slack](https://hex.pm/packages/ueberauth_slack) | [eberauth/ueberauth_slack](https://github.com/ueberauth/ueberauth_slack) | NO |
+| [ueberauth_gitlab](https://hex.pm/packages/ueberauth_gitlab) | [mtchavez/ueberauth_gitlab](https://github.com/mtchavez/ueberauth_gitlab) | |
 | [ueberauth_weibo](https://hex.pm/packages/ueberauth_weibo) | [he9qi/ueberauth_weibo](https://github.com/he9qi/ueberauth_weibo) | YES |
 
 - [How to create and publish Hex.pm package (Elixir)](https://medium.com/kkempin/how-to-create-and-publish-hex-pm-package-elixir-90cb33e2592d)
