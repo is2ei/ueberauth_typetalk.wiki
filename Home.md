@@ -1,8 +1,8 @@
 
 ### Example strategies
 
-| Hex | Repository | Has Test? |
-|-----|------------|-----------|
+| Hex | Repository |
+|-----|------------|
 | [ueberauth](https://hex.pm/packages/ueberauth) | [ueberauth/ueberauth](https://github.com/ueberauth/ueberauth) | 
 | | [ueberauth/ueberauth_example](https://github.com/ueberauth/ueberauth_example) |
 | [ueberauth_auth0](https://hex.pm/packages/ueberauth_auth0) | [sntran/ueberauth_auth0](https://github.com/sntran/ueberauth_auth0) |
